@@ -17,7 +17,7 @@ A computational comparison of 20 disease-causing missense mutations in the human
 ### 1. Structural Domain Clustering (Statistically Significant)
 * **Gain-of-Function (FMPP):** 8 Transmembrane, 2 Cytoplasmic, 0 Extracellular
 * **Loss-of-Function (LHR):** 5 Transmembrane, 0 Cytoplasmic, 5 Extracellular
-* **Chi-Square Test:** `p = 0.0214` (`p < 0.05`)
+* * **Chi-Square Test:** $\chi^2 = 7.69$, $df = 2$, $p = 0.0214$ (`p < 0.05`)
 
 Activating (`Gain`) mutations cluster strongly within the transmembrane helices and cytoplasmic loops (the receptor's conformational switch), whereas inactivating (`Loss`) mutations frequently affect the extracellular hormone-binding domain.
 
