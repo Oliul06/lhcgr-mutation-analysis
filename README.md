@@ -59,6 +59,6 @@ In this set of 20 variants, **domain location** separated Gain from Loss mutatio
 ![Stability Comparison](stability_comparison.png)
 
 ## Files
-- `Untitled0.ipynb`: Python notebook with the statistics and plots
+- `lhcgr_analysis.ipynb` : Python notebook with the statistics and plots
 - `lhcgr_mutations0.csv.xlsx`: curated variant table with DUET and PolyPhen-2 results
 - `lhcgr_structure.png`, `domain_comparison.png`, `stability_comparison.png`: figures shown above
